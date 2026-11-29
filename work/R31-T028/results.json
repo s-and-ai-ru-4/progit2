@@ -1,0 +1,468 @@
+{
+  "checks": [
+    {
+      "name": "fixture history",
+      "expected": [
+        "C",
+        "B",
+        "A"
+      ],
+      "actual": [
+        "C",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "name": "topic starts at B",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "fixture clean",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "update-ref creates guide-test at B",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "new ref history",
+      "expected": [
+        "226aea404f3568921f61f488881c5e4ebe229464",
+        "36c1a677babcce2b332ceab35f98dddc90e83cbe"
+      ],
+      "actual": [
+        "226aea404f3568921f61f488881c5e4ebe229464",
+        "36c1a677babcce2b332ceab35f98dddc90e83cbe"
+      ]
+    },
+    {
+      "name": "guarded update advances ref to C",
+      "expected": "7f1f4be36859cdf9b706f4ed9850a46669e34627",
+      "actual": "7f1f4be36859cdf9b706f4ed9850a46669e34627"
+    },
+    {
+      "name": "stale expected old value cannot move ref",
+      "expected": "7f1f4be36859cdf9b706f4ed9850a46669e34627",
+      "actual": "7f1f4be36859cdf9b706f4ed9850a46669e34627"
+    },
+    {
+      "name": "HEAD remains main",
+      "expected": "refs/heads/main",
+      "actual": "refs/heads/main"
+    },
+    {
+      "name": "current commit unchanged",
+      "expected": "7f1f4be36859cdf9b706f4ed9850a46669e34627",
+      "actual": "7f1f4be36859cdf9b706f4ed9850a46669e34627"
+    },
+    {
+      "name": "index unchanged",
+      "expected": "70d571a7a75867c09d38254b1252d5e2402adaa6",
+      "actual": "70d571a7a75867c09d38254b1252d5e2402adaa6"
+    },
+    {
+      "name": "working tree clean",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "working file preserved",
+      "expected": "one\n",
+      "actual": "one\n"
+    },
+    {
+      "name": "temporary directory removed",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "name": "omitting update-ref fails",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "failure is the decisive ref assertion",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "failed run removes temporary repository",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "successful run removes temporary repository",
+      "expected": true,
+      "actual": true
+    }
+  ],
+  "commands": [
+    {
+      "cwd": "/Users/udaysaha/Documents/ChatGPT/LLM/sai-progit2",
+      "argv": [
+        "git",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "git version 2.54.0 (Apple Git-157)\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "init",
+        "-b",
+        "main"
+      ],
+      "returncode": 0,
+      "stdout": "Initialized empty Git repository in /private<temporary directory>/references/.git/\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.name",
+        "Course Student"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.email",
+        "student@example.invalid"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "core.autocrlf",
+        "false"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "notes.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "A"
+      ],
+      "returncode": 0,
+      "stdout": "[main (root-commit) 36c1a67] A\n 1 file changed, 1 insertion(+)\n create mode 100644 notes.txt\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "36c1a677babcce2b332ceab35f98dddc90e83cbe\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "notes.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "B"
+      ],
+      "returncode": 0,
+      "stdout": "[main 226aea4] B\n 1 file changed, 1 insertion(+)\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "branch",
+        "topic",
+        "226aea404f3568921f61f488881c5e4ebe229464"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "todo.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "C"
+      ],
+      "returncode": 0,
+      "stdout": "[main 7f1f4be] C\n 1 file changed, 1 insertion(+)\n create mode 100644 todo.txt\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "log",
+        "--format=%s"
+      ],
+      "returncode": 0,
+      "stdout": "C\nB\nA\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "rev-parse",
+        "topic"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "write-tree"
+      ],
+      "returncode": 0,
+      "stdout": "70d571a7a75867c09d38254b1252d5e2402adaa6\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "update-ref",
+        "refs/heads/guide-test",
+        "226aea404f3568921f61f488881c5e4ebe229464"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "for-each-ref",
+        "--format=%(objectname)",
+        "refs/heads/guide-test"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "log",
+        "--format=%H",
+        "guide-test"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n36c1a677babcce2b332ceab35f98dddc90e83cbe\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "update-ref",
+        "refs/heads/guide-test",
+        "7f1f4be36859cdf9b706f4ed9850a46669e34627",
+        "226aea404f3568921f61f488881c5e4ebe229464"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "rev-parse",
+        "guide-test"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "update-ref",
+        "refs/heads/guide-test",
+        "36c1a677babcce2b332ceab35f98dddc90e83cbe",
+        "226aea404f3568921f61f488881c5e4ebe229464"
+      ],
+      "returncode": 128,
+      "stdout": "",
+      "stderr": "fatal: update_ref failed for ref 'refs/heads/guide-test': cannot lock ref 'refs/heads/guide-test': is at 7f1f4be36859cdf9b706f4ed9850a46669e34627 but expected 226aea404f3568921f61f488881c5e4ebe229464\n"
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "rev-parse",
+        "guide-test"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "symbolic-ref",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "refs/heads/main\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "write-tree"
+      ],
+      "returncode": 0,
+      "stdout": "70d571a7a75867c09d38254b1252d5e2402adaa6\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/references",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "versions": {
+    "python": "3.14.7",
+    "git": "git version 2.54.0 (Apple Git-157)"
+  },
+  "negative_control": {
+    "argv": [
+      "python3",
+      "tests/guides/refs.py",
+      "--omit-update"
+    ],
+    "expected_returncode": "nonzero",
+    "actual_returncode": 1,
+    "failure": "AssertionError: update-ref creates guide-test at B",
+    "temporary_directory_removed": true
+  }
+}
