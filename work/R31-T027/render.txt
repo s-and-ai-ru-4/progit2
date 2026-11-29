@@ -1,0 +1,5 @@
+Renderer: Asciidoctor 2.0.22 [https://asciidoctor.org]
+Runtime Environment (ruby 4.0.6 (2026-07-14 revision 03b6d3f889) +PRISM [arm64-darwin25]) (lc:UTF-8 fs:UTF-8 in:UTF-8 ex:UTF-8)
+Command: asciidoctor --failure-level WARN -o <external build directory>/R31-T027.html progit.asc
+Result: exit 0; full HTML book generated without warnings or errors.
+Build prerequisite: generated ignored book/contributors.txt from git shortlog, as required by the repository build.

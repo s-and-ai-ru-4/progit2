@@ -1,0 +1,961 @@
+{
+  "checks": [
+    {
+      "name": "fixture history",
+      "expected": [
+        "C",
+        "B",
+        "A"
+      ],
+      "actual": [
+        "C",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "name": "topic starts at B",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "fixture clean",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "apply: correct base",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "apply: current topic branch",
+      "expected": "sc/ruby_client",
+      "actual": "sc/ruby_client"
+    },
+    {
+      "name": "apply: no staged or unstaged changes",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "apply: local author",
+      "expected": "Course Student",
+      "actual": "Course Student"
+    },
+    {
+      "name": "apply: local email",
+      "expected": "student@example.invalid",
+      "actual": "student@example.invalid"
+    },
+    {
+      "name": "apply: patch readable",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "apply: check leaves HEAD unchanged",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "apply: check leaves worktree clean",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "apply: applied content",
+      "expected": "one\n",
+      "actual": "one\n"
+    },
+    {
+      "name": "apply: original main unchanged",
+      "expected": "7f1f4be36859cdf9b706f4ed9850a46669e34627",
+      "actual": "7f1f4be36859cdf9b706f4ed9850a46669e34627"
+    },
+    {
+      "name": "apply does not commit",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "apply does not stage",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "apply adds an untracked file",
+      "expected": "?? todo.txt",
+      "actual": "?? todo.txt"
+    },
+    {
+      "name": "fixture history",
+      "expected": [
+        "C",
+        "B",
+        "A"
+      ],
+      "actual": [
+        "C",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "name": "topic starts at B",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "fixture clean",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "am: correct base",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "am: current topic branch",
+      "expected": "sc/ruby_client",
+      "actual": "sc/ruby_client"
+    },
+    {
+      "name": "am: no staged or unstaged changes",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "am: local author",
+      "expected": "Course Student",
+      "actual": "Course Student"
+    },
+    {
+      "name": "am: local email",
+      "expected": "student@example.invalid",
+      "actual": "student@example.invalid"
+    },
+    {
+      "name": "am: patch readable",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "am: check leaves HEAD unchanged",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "am: check leaves worktree clean",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "am: applied content",
+      "expected": "one\n",
+      "actual": "one\n"
+    },
+    {
+      "name": "am: original main unchanged",
+      "expected": "7f1f4be36859cdf9b706f4ed9850a46669e34627",
+      "actual": "7f1f4be36859cdf9b706f4ed9850a46669e34627"
+    },
+    {
+      "name": "am creates a commit on B",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "am recreates C's tree",
+      "expected": "70d571a7a75867c09d38254b1252d5e2402adaa6",
+      "actual": "70d571a7a75867c09d38254b1252d5e2402adaa6"
+    },
+    {
+      "name": "am leaves clean status",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "temporary directory removed",
+      "expected": false,
+      "actual": false
+    }
+  ],
+  "commands": [
+    {
+      "cwd": "/Users/udaysaha/Documents/ChatGPT/LLM/sai-progit2",
+      "argv": [
+        "git",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "git version 2.54.0 (Apple Git-157)\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "init",
+        "-b",
+        "main"
+      ],
+      "returncode": 0,
+      "stdout": "Initialized empty Git repository in /private<temporary directory>/apply/.git/\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.name",
+        "Course Student"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.email",
+        "student@example.invalid"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "core.autocrlf",
+        "false"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "notes.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "A"
+      ],
+      "returncode": 0,
+      "stdout": "[main (root-commit) 36c1a67] A\n 1 file changed, 1 insertion(+)\n create mode 100644 notes.txt\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "36c1a677babcce2b332ceab35f98dddc90e83cbe\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "notes.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "B"
+      ],
+      "returncode": 0,
+      "stdout": "[main 226aea4] B\n 1 file changed, 1 insertion(+)\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "branch",
+        "topic",
+        "226aea404f3568921f61f488881c5e4ebe229464"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "todo.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "C"
+      ],
+      "returncode": 0,
+      "stdout": "[main 7f1f4be] C\n 1 file changed, 1 insertion(+)\n create mode 100644 todo.txt\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "log",
+        "--format=%s"
+      ],
+      "returncode": 0,
+      "stdout": "C\nB\nA\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "rev-parse",
+        "topic"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "format-patch",
+        "-1",
+        "--stdout",
+        "7f1f4be36859cdf9b706f4ed9850a46669e34627"
+      ],
+      "returncode": 0,
+      "stdout": "From 7f1f4be36859cdf9b706f4ed9850a46669e34627 Mon Sep 17 00:00:00 2001\nFrom: Course Student <student@example.invalid>\nDate: Thu, 1 Jan 2026 12:00:00 +0000\nSubject: [PATCH] C\n\n---\n todo.txt | 1 +\n 1 file changed, 1 insertion(+)\n create mode 100644 todo.txt\n\ndiff --git a/todo.txt b/todo.txt\nnew file mode 100644\nindex 0000000..5626abf\n--- /dev/null\n+++ b/todo.txt\n@@ -0,0 +1 @@\n+one\n-- \n2.54.0 (Apple Git-157)\n\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "checkout",
+        "-b",
+        "sc/ruby_client",
+        "topic"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "Switched to a new branch 'sc/ruby_client'\n"
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "symbolic-ref",
+        "--short",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "sc/ruby_client\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.name"
+      ],
+      "returncode": 0,
+      "stdout": "Course Student\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.email"
+      ],
+      "returncode": 0,
+      "stdout": "student@example.invalid\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "apply",
+        "--check",
+        "<temporary directory>/apply.patch"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "apply",
+        "<temporary directory>/apply.patch"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "rev-parse",
+        "main"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "diff",
+        "--cached",
+        "--name-only"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/apply",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "?? todo.txt\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "init",
+        "-b",
+        "main"
+      ],
+      "returncode": 0,
+      "stdout": "Initialized empty Git repository in /private<temporary directory>/am/.git/\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.name",
+        "Course Student"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.email",
+        "student@example.invalid"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "core.autocrlf",
+        "false"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "notes.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "A"
+      ],
+      "returncode": 0,
+      "stdout": "[main (root-commit) 36c1a67] A\n 1 file changed, 1 insertion(+)\n create mode 100644 notes.txt\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "36c1a677babcce2b332ceab35f98dddc90e83cbe\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "notes.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "B"
+      ],
+      "returncode": 0,
+      "stdout": "[main 226aea4] B\n 1 file changed, 1 insertion(+)\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "branch",
+        "topic",
+        "226aea404f3568921f61f488881c5e4ebe229464"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "todo.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "C"
+      ],
+      "returncode": 0,
+      "stdout": "[main 7f1f4be] C\n 1 file changed, 1 insertion(+)\n create mode 100644 todo.txt\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "log",
+        "--format=%s"
+      ],
+      "returncode": 0,
+      "stdout": "C\nB\nA\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "rev-parse",
+        "topic"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "format-patch",
+        "-1",
+        "--stdout",
+        "7f1f4be36859cdf9b706f4ed9850a46669e34627"
+      ],
+      "returncode": 0,
+      "stdout": "From 7f1f4be36859cdf9b706f4ed9850a46669e34627 Mon Sep 17 00:00:00 2001\nFrom: Course Student <student@example.invalid>\nDate: Thu, 1 Jan 2026 12:00:00 +0000\nSubject: [PATCH] C\n\n---\n todo.txt | 1 +\n 1 file changed, 1 insertion(+)\n create mode 100644 todo.txt\n\ndiff --git a/todo.txt b/todo.txt\nnew file mode 100644\nindex 0000000..5626abf\n--- /dev/null\n+++ b/todo.txt\n@@ -0,0 +1 @@\n+one\n-- \n2.54.0 (Apple Git-157)\n\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "checkout",
+        "-b",
+        "sc/ruby_client",
+        "topic"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "Switched to a new branch 'sc/ruby_client'\n"
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "symbolic-ref",
+        "--short",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "sc/ruby_client\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.name"
+      ],
+      "returncode": 0,
+      "stdout": "Course Student\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.email"
+      ],
+      "returncode": 0,
+      "stdout": "student@example.invalid\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "apply",
+        "--check",
+        "<temporary directory>/am.patch"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "am",
+        "<temporary directory>/am.patch"
+      ],
+      "returncode": 0,
+      "stdout": "Applying: C\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "rev-parse",
+        "main"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD^"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD^{tree}"
+      ],
+      "returncode": 0,
+      "stdout": "70d571a7a75867c09d38254b1252d5e2402adaa6\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "rev-parse",
+        "7f1f4be36859cdf9b706f4ed9850a46669e34627^{tree}"
+      ],
+      "returncode": 0,
+      "stdout": "70d571a7a75867c09d38254b1252d5e2402adaa6\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/am",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "versions": {
+    "python": "3.14.7",
+    "git": "git version 2.54.0 (Apple Git-157)"
+  }
+}
