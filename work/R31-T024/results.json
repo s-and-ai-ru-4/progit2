@@ -1,0 +1,431 @@
+{
+  "checks": [
+    {
+      "name": "fixture history",
+      "expected": [
+        "C",
+        "B",
+        "A"
+      ],
+      "actual": [
+        "C",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "name": "topic starts at B",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "fixture clean",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "only the intended path staged",
+      "expected": "release notes.txt",
+      "actual": "release notes.txt"
+    },
+    {
+      "name": "staged content",
+      "expected": "release",
+      "actual": "release"
+    },
+    {
+      "name": "branch listing",
+      "expected": "* main\n  topic\n",
+      "actual": "* main\n  topic\n"
+    },
+    {
+      "name": "verbose main commit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "verbose topic commit",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "created branch",
+      "expected": "7f1f4be36859cdf9b706f4ed9850a46669e34627",
+      "actual": "7f1f4be36859cdf9b706f4ed9850a46669e34627"
+    },
+    {
+      "name": "file is not a revision",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "failed branch absent",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "current branch unchanged",
+      "expected": "main",
+      "actual": "main"
+    },
+    {
+      "name": "branch commands preserve index",
+      "expected": "release notes.txt",
+      "actual": "release notes.txt"
+    },
+    {
+      "name": "branch commands preserve file",
+      "expected": "release\n",
+      "actual": "release\n"
+    },
+    {
+      "name": "temporary directory removed",
+      "expected": false,
+      "actual": false
+    }
+  ],
+  "commands": [
+    {
+      "cwd": "/Users/udaysaha/Documents/ChatGPT/LLM/sai-progit2",
+      "argv": [
+        "git",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "git version 2.54.0 (Apple Git-157)\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "init",
+        "-b",
+        "main"
+      ],
+      "returncode": 0,
+      "stdout": "Initialized empty Git repository in /private<temporary directory>/sample data/.git/\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.name",
+        "Course Student"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.email",
+        "student@example.invalid"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "core.autocrlf",
+        "false"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "notes.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "A"
+      ],
+      "returncode": 0,
+      "stdout": "[main (root-commit) 36c1a67] A\n 1 file changed, 1 insertion(+)\n create mode 100644 notes.txt\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "36c1a677babcce2b332ceab35f98dddc90e83cbe\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "notes.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "B"
+      ],
+      "returncode": 0,
+      "stdout": "[main 226aea4] B\n 1 file changed, 1 insertion(+)\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "branch",
+        "topic",
+        "226aea404f3568921f61f488881c5e4ebe229464"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "todo.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "C"
+      ],
+      "returncode": 0,
+      "stdout": "[main 7f1f4be] C\n 1 file changed, 1 insertion(+)\n create mode 100644 todo.txt\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "log",
+        "--format=%s"
+      ],
+      "returncode": 0,
+      "stdout": "C\nB\nA\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "rev-parse",
+        "topic"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>",
+      "argv": [
+        "sh",
+        "-c",
+        "git -C \"sample data\" add -- \"release notes.txt\""
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "diff",
+        "--cached",
+        "--name-only"
+      ],
+      "returncode": 0,
+      "stdout": "release notes.txt\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "show",
+        ":release notes.txt"
+      ],
+      "returncode": 0,
+      "stdout": "release\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>",
+      "argv": [
+        "sh",
+        "-c",
+        "git -C \"sample data\" branch --list"
+      ],
+      "returncode": 0,
+      "stdout": "* main\n  topic\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>",
+      "argv": [
+        "sh",
+        "-c",
+        "git -C \"sample data\" branch -v"
+      ],
+      "returncode": 0,
+      "stdout": "* main  7f1f4be C\n  topic 226aea4 B\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "branch",
+        "release-review",
+        "main"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "rev-parse",
+        "release-review"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "branch",
+        "bad-review",
+        "release notes.txt"
+      ],
+      "returncode": 128,
+      "stdout": "",
+      "stderr": "fatal: not a valid object name: 'release notes.txt'\n"
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "branch",
+        "--list",
+        "bad-review"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "symbolic-ref",
+        "--short",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "main\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/sample data",
+      "argv": [
+        "git",
+        "diff",
+        "--cached",
+        "--name-only"
+      ],
+      "returncode": 0,
+      "stdout": "release notes.txt\n",
+      "stderr": ""
+    }
+  ],
+  "versions": {
+    "python": "3.14.7",
+    "git": "git version 2.54.0 (Apple Git-157)"
+  }
+}
