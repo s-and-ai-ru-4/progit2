@@ -1,0 +1,601 @@
+{
+  "checks": [
+    {
+      "name": "fixture history",
+      "expected": [
+        "C",
+        "B",
+        "A"
+      ],
+      "actual": [
+        "C",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "name": "topic starts at B",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "fixture clean",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "actual: initial HEAD",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "actual: initial tracking ref",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "preview: initial HEAD",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "preview: initial tracking ref",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "remote is at C",
+      "expected": "7f1f4be36859cdf9b706f4ed9850a46669e34627",
+      "actual": "7f1f4be36859cdf9b706f4ed9850a46669e34627"
+    },
+    {
+      "name": "equivalent client indexes",
+      "expected": "f85b72cccab2aab0cfca333f78ab1ff302be5f7b",
+      "actual": "f85b72cccab2aab0cfca333f78ab1ff302be5f7b"
+    },
+    {
+      "name": "actual: tracking ref after fetch",
+      "expected": "7f1f4be36859cdf9b706f4ed9850a46669e34627",
+      "actual": "7f1f4be36859cdf9b706f4ed9850a46669e34627"
+    },
+    {
+      "name": "actual: local main unchanged",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "actual: index unchanged",
+      "expected": "f85b72cccab2aab0cfca333f78ab1ff302be5f7b",
+      "actual": "f85b72cccab2aab0cfca333f78ab1ff302be5f7b"
+    },
+    {
+      "name": "actual: clean status",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "actual: worktree unchanged",
+      "expected": "alpha\nbeta\n",
+      "actual": "alpha\nbeta\n"
+    },
+    {
+      "name": "actual: C not checked out",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "name": "preview: tracking ref after fetch",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "preview: local main unchanged",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "preview: index unchanged",
+      "expected": "f85b72cccab2aab0cfca333f78ab1ff302be5f7b",
+      "actual": "f85b72cccab2aab0cfca333f78ab1ff302be5f7b"
+    },
+    {
+      "name": "preview: clean status",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "preview: worktree unchanged",
+      "expected": "alpha\nbeta\n",
+      "actual": "alpha\nbeta\n"
+    },
+    {
+      "name": "preview: C not checked out",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "name": "fetch does not modify remote",
+      "expected": "7f1f4be36859cdf9b706f4ed9850a46669e34627",
+      "actual": "7f1f4be36859cdf9b706f4ed9850a46669e34627"
+    },
+    {
+      "name": "temporary directory removed",
+      "expected": false,
+      "actual": false
+    }
+  ],
+  "commands": [
+    {
+      "cwd": "/Users/udaysaha/Documents/ChatGPT/LLM/sai-progit2",
+      "argv": [
+        "git",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "git version 2.54.0 (Apple Git-157)\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "init",
+        "-b",
+        "main"
+      ],
+      "returncode": 0,
+      "stdout": "Initialized empty Git repository in /private<temporary directory>/seed/.git/\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.name",
+        "Course Student"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.email",
+        "student@example.invalid"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "core.autocrlf",
+        "false"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "notes.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "A"
+      ],
+      "returncode": 0,
+      "stdout": "[main (root-commit) 36c1a67] A\n 1 file changed, 1 insertion(+)\n create mode 100644 notes.txt\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "36c1a677babcce2b332ceab35f98dddc90e83cbe\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "notes.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "B"
+      ],
+      "returncode": 0,
+      "stdout": "[main 226aea4] B\n 1 file changed, 1 insertion(+)\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "branch",
+        "topic",
+        "226aea404f3568921f61f488881c5e4ebe229464"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "todo.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "C"
+      ],
+      "returncode": 0,
+      "stdout": "[main 7f1f4be] C\n 1 file changed, 1 insertion(+)\n create mode 100644 todo.txt\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "log",
+        "--format=%s"
+      ],
+      "returncode": 0,
+      "stdout": "C\nB\nA\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "rev-parse",
+        "topic"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>",
+      "argv": [
+        "git",
+        "init",
+        "--bare",
+        "-b",
+        "main",
+        "<temporary directory>/remote.git"
+      ],
+      "returncode": 0,
+      "stdout": "Initialized empty Git repository in /private<temporary directory>/remote.git/\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "push",
+        "file://<temporary directory>/remote.git",
+        "topic:refs/heads/main"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "To file://<temporary directory>/remote.git\n * [new branch]      topic -> main\n"
+    },
+    {
+      "cwd": "<temporary directory>",
+      "argv": [
+        "git",
+        "clone",
+        "file://<temporary directory>/remote.git",
+        "<temporary directory>/actual"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "Cloning into '<temporary directory>/actual'...\n"
+    },
+    {
+      "cwd": "<temporary directory>/actual",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/actual",
+      "argv": [
+        "git",
+        "rev-parse",
+        "origin/main"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>",
+      "argv": [
+        "git",
+        "clone",
+        "file://<temporary directory>/remote.git",
+        "<temporary directory>/preview"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "Cloning into '<temporary directory>/preview'...\n"
+    },
+    {
+      "cwd": "<temporary directory>/preview",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/preview",
+      "argv": [
+        "git",
+        "rev-parse",
+        "origin/main"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/seed",
+      "argv": [
+        "git",
+        "push",
+        "file://<temporary directory>/remote.git",
+        "main:refs/heads/main"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "To file://<temporary directory>/remote.git\n   226aea4..7f1f4be  main -> main\n"
+    },
+    {
+      "cwd": "<temporary directory>/remote.git",
+      "argv": [
+        "git",
+        "rev-parse",
+        "main"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/actual",
+      "argv": [
+        "git",
+        "write-tree"
+      ],
+      "returncode": 0,
+      "stdout": "f85b72cccab2aab0cfca333f78ab1ff302be5f7b\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/preview",
+      "argv": [
+        "git",
+        "write-tree"
+      ],
+      "returncode": 0,
+      "stdout": "f85b72cccab2aab0cfca333f78ab1ff302be5f7b\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/actual",
+      "argv": [
+        "git",
+        "fetch",
+        "origin"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "From file://<temporary directory>/remote\n   226aea4..7f1f4be  main       -> origin/main\n"
+    },
+    {
+      "cwd": "<temporary directory>/actual",
+      "argv": [
+        "git",
+        "rev-parse",
+        "origin/main"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/actual",
+      "argv": [
+        "git",
+        "rev-parse",
+        "main"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/actual",
+      "argv": [
+        "git",
+        "write-tree"
+      ],
+      "returncode": 0,
+      "stdout": "f85b72cccab2aab0cfca333f78ab1ff302be5f7b\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/actual",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/preview",
+      "argv": [
+        "git",
+        "fetch",
+        "--dry-run",
+        "origin"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "From file://<temporary directory>/remote\n   226aea4..7f1f4be  main       -> origin/main\n"
+    },
+    {
+      "cwd": "<temporary directory>/preview",
+      "argv": [
+        "git",
+        "rev-parse",
+        "origin/main"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/preview",
+      "argv": [
+        "git",
+        "rev-parse",
+        "main"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/preview",
+      "argv": [
+        "git",
+        "write-tree"
+      ],
+      "returncode": 0,
+      "stdout": "f85b72cccab2aab0cfca333f78ab1ff302be5f7b\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/preview",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/remote.git",
+      "argv": [
+        "git",
+        "rev-parse",
+        "main"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    }
+  ],
+  "versions": {
+    "python": "3.14.7",
+    "git": "git version 2.54.0 (Apple Git-157)"
+  }
+}
