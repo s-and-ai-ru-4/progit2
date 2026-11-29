@@ -1,0 +1,344 @@
+{
+  "checks": [
+    {
+      "name": "fixture history",
+      "expected": [
+        "C",
+        "B",
+        "A"
+      ],
+      "actual": [
+        "C",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "name": "topic starts at B",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "fixture clean",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "failure category is repository discovery",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "corrected history contains A B C",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "three commits shown",
+      "expected": 3,
+      "actual": 3
+    },
+    {
+      "name": "HEAD unchanged",
+      "expected": "7f1f4be36859cdf9b706f4ed9850a46669e34627",
+      "actual": "7f1f4be36859cdf9b706f4ed9850a46669e34627"
+    },
+    {
+      "name": "topic unchanged",
+      "expected": "226aea404f3568921f61f488881c5e4ebe229464",
+      "actual": "226aea404f3568921f61f488881c5e4ebe229464"
+    },
+    {
+      "name": "read-only history leaves clean status",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "name": "worktree preserved",
+      "expected": "one\n",
+      "actual": "one\n"
+    },
+    {
+      "name": "temporary directory removed",
+      "expected": false,
+      "actual": false
+    }
+  ],
+  "commands": [
+    {
+      "cwd": "/Users/udaysaha/Documents/ChatGPT/LLM/sai-progit2",
+      "argv": [
+        "git",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "git version 2.54.0 (Apple Git-157)\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "init",
+        "-b",
+        "main"
+      ],
+      "returncode": 0,
+      "stdout": "Initialized empty Git repository in /private<temporary directory>/project/.git/\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.name",
+        "Course Student"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "user.email",
+        "student@example.invalid"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "config",
+        "--local",
+        "core.autocrlf",
+        "false"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "notes.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "A"
+      ],
+      "returncode": 0,
+      "stdout": "[main (root-commit) 36c1a67] A\n 1 file changed, 1 insertion(+)\n create mode 100644 notes.txt\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "36c1a677babcce2b332ceab35f98dddc90e83cbe\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "notes.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "B"
+      ],
+      "returncode": 0,
+      "stdout": "[main 226aea4] B\n 1 file changed, 1 insertion(+)\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "branch",
+        "topic",
+        "226aea404f3568921f61f488881c5e4ebe229464"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "add",
+        "--",
+        "todo.txt"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "commit",
+        "-m",
+        "C"
+      ],
+      "returncode": 0,
+      "stdout": "[main 7f1f4be] C\n 1 file changed, 1 insertion(+)\n create mode 100644 todo.txt\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "log",
+        "--format=%s"
+      ],
+      "returncode": 0,
+      "stdout": "C\nB\nA\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "rev-parse",
+        "topic"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/outside",
+      "argv": [
+        "git",
+        "log",
+        "--oneline",
+        "--all"
+      ],
+      "returncode": 128,
+      "stdout": "",
+      "stderr": "fatal: not a git repository (or any of the parent directories): .git\n"
+    },
+    {
+      "cwd": "<temporary directory>/outside",
+      "argv": [
+        "git",
+        "-C",
+        "<temporary directory>/project",
+        "log",
+        "--format=%H",
+        "--all"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n226aea404f3568921f61f488881c5e4ebe229464\n36c1a677babcce2b332ceab35f98dddc90e83cbe\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "7f1f4be36859cdf9b706f4ed9850a46669e34627\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "rev-parse",
+        "topic"
+      ],
+      "returncode": 0,
+      "stdout": "226aea404f3568921f61f488881c5e4ebe229464\n",
+      "stderr": ""
+    },
+    {
+      "cwd": "<temporary directory>/project",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "versions": {
+    "python": "3.14.7",
+    "git": "git version 2.54.0 (Apple Git-157)"
+  },
+  "scope": "Exercises git log, the history preflight for gitk; no graphical window is launched."
+}
