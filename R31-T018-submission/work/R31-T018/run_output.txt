@@ -1,0 +1,4 @@
+OK: A=2ee4c49 B=a5bbd3a C=be48cf7 old=6f94237 amended=132781a
+OK: negative control failed as expected (amend omitted -> exit 1 )
+ALL CHECKS PASSED
+exit=0

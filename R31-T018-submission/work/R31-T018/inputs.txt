@@ -1,0 +1,11 @@
+Task: R31-T018 (3 of 5) - guide: undoing (book/02-git-basics/sections/undoing.asc)
+Repo fixture: branch main, author Course Student <student@example.invalid>
+  A: creates notes.txt "alpha\n"
+  B: appends "beta\n" to notes.txt
+  C: adds todo.txt "one\n"
+  branch topic created at B
+Guide sequence replayed:
+  git commit -m 'Initial commit'
+  git add forgotten_file
+  git commit --amend          <- decisive command
+No remote needed.

@@ -1,0 +1,4 @@
+
+// Guide check: tests/guides/test_undoing.py replays the `git commit --amend`
+// sequence from this section in a temporary repository and asserts the Git state.
+// Run it from the repository root with: python3 tests/guides/test_undoing.py

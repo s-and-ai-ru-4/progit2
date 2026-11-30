@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/claude/R31-T018-submission/work/R31-T018/check.py", line 94, in <module>
+    run()
+  File "/home/claude/R31-T018-submission/work/R31-T018/check.py", line 69, in run
+    assert d_new != d_old, "amend must rewrite the commit (new object id)"
+           ^^^^^^^^^^^^^^
+AssertionError: amend must rewrite the commit (new object id)
+exit=1
