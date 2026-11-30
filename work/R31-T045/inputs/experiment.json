@@ -1,0 +1,19 @@
+{
+  "branch": "main",
+  "topic_branch": "topic",
+  "author_name": "Course Student",
+  "author_email": "student@example.invalid",
+  "rerere_enabled": true,
+  "paths": {
+    "conflict_file": "release notes.txt",
+    "sample_directory": "sample data",
+    "sample_file": "sample data/example.txt"
+  },
+  "expected_resolution": "main version plus topic version",
+  "operations": [
+    "git rerere status",
+    "git rerere diff",
+    "git add -- \"release notes.txt\"",
+    "git diff -- \"release notes.txt\""
+  ]
+}

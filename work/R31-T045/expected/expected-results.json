@@ -1,0 +1,7 @@
+{
+  "conflict_file": "release notes.txt",
+  "sample_directory": "sample data",
+  "expected_resolution": "main version plus topic version\n",
+  "rerere_enabled": true,
+  "all_checks_expected_to_pass": true
+}

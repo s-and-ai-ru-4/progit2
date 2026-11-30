@@ -1,0 +1,39 @@
+{
+  "checks": {
+    "commit_A_created": true,
+    "commit_B_created": true,
+    "commit_C_created": true,
+    "topic_branch_created_at_A": true,
+    "rerere_enabled_locally": true,
+    "first_merge_created_conflict": true,
+    "rerere_status_detected_conflict_file": true,
+    "manual_resolution_recorded": true,
+    "second_merge_reused_resolution": true,
+    "no_conflict_markers_remain": true,
+    "sample_path_with_spaces_preserved": true,
+    "git_add_with_quoted_paths_succeeded": true,
+    "quoted_filename_staged": true,
+    "sample_directory_staged": true,
+    "git_diff_with_quoted_path_shows_change": true,
+    "no_unmerged_index_entries": true
+  },
+  "evidence": {
+    "commit_A": "75029d2efa9033a6c67828f7307999ee765889b9",
+    "commit_B": "49c3f1257492d39f254b359ae33c59baf6477024",
+    "commit_C": "88f015bf48f6a5208acb074f927a14460b4de619",
+    "first_merge_output": "Auto-merging release notes.txt\nCONFLICT (content): Merge conflict in release notes.txt\nAutomatic merge failed; fix conflicts and then commit the result.\nRecorded preimage for 'release notes.txt'\n",
+    "rerere_status": "release notes.txt",
+    "rerere_diff_before_resolution": "--- a/release notes.txt\n+++ b/release notes.txt\n@@ -1,5 +1,5 @@\n-<<<<<<<\n+<<<<<<< HEAD\n main version\n =======\n topic version\n->>>>>>>\n+>>>>>>> topic\n",
+    "rerere_diff_after_resolution": "--- a/release notes.txt\n+++ b/release notes.txt\n@@ -1,5 +1 @@\n-<<<<<<<\n-main version\n-=======\n-topic version\n->>>>>>>\n+main version plus topic version\n",
+    "second_merge_output": "Auto-merging release notes.txt\nCONFLICT (content): Merge conflict in release notes.txt\nAutomatic merge failed; fix conflicts and then commit the result.\nResolved 'release notes.txt' using previous resolution.\n",
+    "recovered_file_content": "main version plus topic version\n",
+    "sample_file_content": "topic sample\n",
+    "staged_paths": [
+      "release notes.txt",
+      "sample data/example.txt"
+    ],
+    "quoted_diff": "diff --git a/release notes.txt b/release notes.txt\nindex abd82df..994d231 100644\n--- a/release notes.txt\t\n+++ b/release notes.txt\t\n@@ -1 +1 @@\n-main version\n+main version plus topic version\n",
+    "unmerged_index_entries": "",
+    "merge_commit_before_reset": "156916472cae6db9cca76e390d0269b5084d2dcb"
+  }
+}
