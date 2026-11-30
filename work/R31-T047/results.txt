@@ -1,0 +1,31 @@
+inputs: url=file:///tmp/tmp576cmy3d/server.git A=28bd66baf3ef05717b22a5312805dab8d8b0a183 B=ac50ccbf776c2d637935811c0bc1d04f0a0e1e4e C=79a299e099ae4290fca74f9b73103181eb9fef6b
+default fetch refspec
+  expected: '+refs/heads/*:refs/remotes/origin/*'
+  actual:   '+refs/heads/*:refs/remotes/origin/*'
+server has main at C
+  expected: '79a299e099ae4290fca74f9b73103181eb9fef6b\trefs/heads/main\n'
+  actual:   '79a299e099ae4290fca74f9b73103181eb9fef6b\trefs/heads/main\n'
+before fetch: tracking ref missing (show-ref status)
+  expected: 1
+  actual:   1
+bad case exit status: 128
+before fetch: git log fails
+  expected: True
+  actual:   True
+after fetch: tracking ref exists (show-ref status)
+  expected: 0
+  actual:   0
+after fetch: origin/main is C
+  expected: '79a299e099ae4290fca74f9b73103181eb9fef6b'
+  actual:   '79a299e099ae4290fca74f9b73103181eb9fef6b'
+after fetch: origin/topic is B
+  expected: 'ac50ccbf776c2d637935811c0bc1d04f0a0e1e4e'
+  actual:   'ac50ccbf776c2d637935811c0bc1d04f0a0e1e4e'
+after fetch: same git log succeeds with C, B, A
+  expected: ['79a299e099ae4290fca74f9b73103181eb9fef6b', 'ac50ccbf776c2d637935811c0bc1d04f0a0e1e4e', '28bd66baf3ef05717b22a5312805dab8d8b0a183']
+  actual:   ['79a299e099ae4290fca74f9b73103181eb9fef6b', 'ac50ccbf776c2d637935811c0bc1d04f0a0e1e4e', '28bd66baf3ef05717b22a5312805dab8d8b0a183']
+fetch left local branches, HEAD, index and worktree unchanged
+  expected: True
+  actual:   True
+tools: git version 2.43.0 | Python 3.13.18
+PASS
