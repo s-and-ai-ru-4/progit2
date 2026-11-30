@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "A_commit_created": true,
+    "B_commit_created": true,
+    "C_commit_created": true,
+    "topic_points_to_B": true,
+    "reset_moved_HEAD_to_B": true,
+    "C_found_in_reflog": true,
+    "recovered_HEAD_is_C": true,
+    "recovered_tree_matches_C": true,
+    "notes_content_restored": true,
+    "todo_content_restored": true,
+    "working_tree_clean": true
+  },
+  "evidence": {
+    "commit_A": "7de76f2807c33a41e32e1f6867c41e0717ac705b",
+    "commit_B": "10f687dab710c4fb451fb2bd50a91270bdcc9bdf",
+    "commit_C": "b392d5f7493f1607ba8b1b35fd0d64faf06580e5",
+    "tree_C": "70d571a7a75867c09d38254b1252d5e2402adaa6",
+    "reflog_entries": [
+      "10f687dab710c4fb451fb2bd50a91270bdcc9bdf",
+      "b392d5f7493f1607ba8b1b35fd0d64faf06580e5",
+      "10f687dab710c4fb451fb2bd50a91270bdcc9bdf",
+      "7de76f2807c33a41e32e1f6867c41e0717ac705b"
+    ],
+    "recovered_HEAD": "b392d5f7493f1607ba8b1b35fd0d64faf06580e5",
+    "recovered_tree": "70d571a7a75867c09d38254b1252d5e2402adaa6",
+    "topic_branch_commit": "10f687dab710c4fb451fb2bd50a91270bdcc9bdf",
+    "current_branch": "main",
+    "notes.txt": "alpha\nbeta\n",
+    "todo.txt": "one\n"
+  }
+}
