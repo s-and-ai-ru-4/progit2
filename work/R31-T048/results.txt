@@ -1,0 +1,49 @@
+--- normal sequence: child exit 0
+inputs: url=file:///tmp/tmprw9mq4kb/r31-t048-0j_6www5/server.git A=c6d690036fe3628f8dda4f20b2da3540e3adecc6 B=c15ab3bb3a39263626e5090022f126641b73ece5 C=eca5eb6c5a1eb0518320b620e8300be874a574c0 omit_clone=False
+git remote
+  expected: 'origin\n'
+  actual:   'origin\n'
+git remote -v
+  expected: 'origin\tfile:///tmp/tmprw9mq4kb/r31-t048-0j_6www5/server.git (fetch)\norigin\tfile:///tmp/tmprw9mq4kb/r31-t048-0j_6www5/server.git (push)\n'
+  actual:   'origin\tfile:///tmp/tmprw9mq4kb/r31-t048-0j_6www5/server.git (fetch)\norigin\tfile:///tmp/tmprw9mq4kb/r31-t048-0j_6www5/server.git (push)\n'
+HEAD is on main
+  expected: 'refs/heads/main'
+  actual:   'refs/heads/main'
+HEAD is C
+  expected: 'eca5eb6c5a1eb0518320b620e8300be874a574c0'
+  actual:   'eca5eb6c5a1eb0518320b620e8300be874a574c0'
+origin/main is C
+  expected: 'eca5eb6c5a1eb0518320b620e8300be874a574c0'
+  actual:   'eca5eb6c5a1eb0518320b620e8300be874a574c0'
+origin/topic is B
+  expected: 'c15ab3bb3a39263626e5090022f126641b73ece5'
+  actual:   'c15ab3bb3a39263626e5090022f126641b73ece5'
+main tracks origin/main
+  expected: 'origin/main'
+  actual:   'origin/main'
+working tree is clean
+  expected: ''
+  actual:   ''
+PASS: integration
+normal sequence succeeds
+  expected: 0
+  actual:   0
+normal sequence: temporary directory cleaned up
+  expected: []
+  actual:   []
+--- clone omitted: child exit 1
+inputs: url=file:///tmp/tmpx79ha_7a/r31-t048-2ry1y2bw/server.git A=c6d690036fe3628f8dda4f20b2da3540e3adecc6 B=c15ab3bb3a39263626e5090022f126641b73ece5 C=eca5eb6c5a1eb0518320b620e8300be874a574c0 omit_clone=True
+git remote
+  expected: 'origin\n'
+  actual:   ''
+omitting the clone makes the test fail
+  expected: True
+  actual:   True
+it fails at the 'git remote' assertion
+  expected: 'AssertionError: git remote'
+  actual:   'AssertionError: git remote'
+clone omitted: temporary directory cleaned up
+  expected: []
+  actual:   []
+tools: git version 2.43.0 | Python 3.13.18
+PASS
