@@ -1,0 +1,63 @@
+Python 3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]
+git version 2.54.0 (Apple Git-157)
+Default branch on hub
+  expected: 'refs/heads/main'
+  actual:   'refs/heads/main'
+Local main ancestry
+  expected: ['23dd94356d87ac3f2eecdb9db08b0b6375d9b28e', 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2', '2ca815155991a625323eb83842ac62f4fd869498']
+  actual:   ['23dd94356d87ac3f2eecdb9db08b0b6375d9b28e', 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2', '2ca815155991a625323eb83842ac62f4fd869498']
+
+Before push
+Hub branch tips
+  expected: ['d65ea970bf629d60fdfcb3ab01c2ddd5acd605b2', 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2']
+  actual:   ['d65ea970bf629d60fdfcb3ab01c2ddd5acd605b2', 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2']
+Local branch tips
+  expected: ['23dd94356d87ac3f2eecdb9db08b0b6375d9b28e', 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2']
+  actual:   ['23dd94356d87ac3f2eecdb9db08b0b6375d9b28e', 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2']
+Remote-tracking tips
+  expected: ['d65ea970bf629d60fdfcb3ab01c2ddd5acd605b2', 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2']
+  actual:   ['d65ea970bf629d60fdfcb3ab01c2ddd5acd605b2', 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2']
+Checked-out branch
+  expected: 'refs/heads/topic'
+  actual:   'refs/heads/topic'
+Checked-out commit
+  expected: 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2'
+  actual:   'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2'
+Checkout status
+  expected: ''
+  actual:   ''
+Working notes.txt
+  expected: b'alpha\nbeta\n'
+  actual:   b'alpha\nbeta\n'
+Working todo.txt exists
+  expected: False
+  actual:   False
+To file:///var/folders/_z/dydwd2bn32q939dl89j9csch0000gn/T/workflow-push-ixvvtm2k/remote.git
+   d65ea97..23dd943  main -> main
+
+After push
+Hub branch tips
+  expected: ['23dd94356d87ac3f2eecdb9db08b0b6375d9b28e', 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2']
+  actual:   ['23dd94356d87ac3f2eecdb9db08b0b6375d9b28e', 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2']
+Local branch tips
+  expected: ['23dd94356d87ac3f2eecdb9db08b0b6375d9b28e', 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2']
+  actual:   ['23dd94356d87ac3f2eecdb9db08b0b6375d9b28e', 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2']
+Remote-tracking tips
+  expected: ['23dd94356d87ac3f2eecdb9db08b0b6375d9b28e', 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2']
+  actual:   ['23dd94356d87ac3f2eecdb9db08b0b6375d9b28e', 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2']
+Checked-out branch
+  expected: 'refs/heads/topic'
+  actual:   'refs/heads/topic'
+Checked-out commit
+  expected: 'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2'
+  actual:   'd65ea970bf629d60fdfcb3ab01c2ddd5acd605b2'
+Checkout status
+  expected: ''
+  actual:   ''
+Working notes.txt
+  expected: b'alpha\nbeta\n'
+  actual:   b'alpha\nbeta\n'
+Working todo.txt exists
+  expected: False
+  actual:   False
+All assertions passed.
