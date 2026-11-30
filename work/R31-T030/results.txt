@@ -1,0 +1,111 @@
+Python 3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]
+git version 2.54.0 (Apple Git-157)
+Original local name
+  expected: 'Course Student'
+  actual:   'Course Student'
+
+Before changing user.name
+Local user.name
+  expected: 'Course Student'
+  actual:   'Course Student'
+Author identity for new commits
+  expected: 'Course Student <student@example.invalid>'
+  actual:   'Course Student <student@example.invalid>'
+Recorded authors
+  expected: ['Course Student <student@example.invalid>', 'Course Student <student@example.invalid>', 'Course Student <student@example.invalid>']
+  actual:   ['Course Student <student@example.invalid>', 'Course Student <student@example.invalid>', 'Course Student <student@example.invalid>']
+Symbolic HEAD
+  expected: 'refs/heads/main'
+  actual:   'refs/heads/main'
+Main and topic tips
+  expected: ['b78e7fdde4d8b0f2913e8c7d9e2bca04f796319d', 'b1fdb8d0e7c97e784fc551787ed1206f1bd80830']
+  actual:   ['b78e7fdde4d8b0f2913e8c7d9e2bca04f796319d', 'b1fdb8d0e7c97e784fc551787ed1206f1bd80830']
+Main ancestry
+  expected: ['b78e7fdde4d8b0f2913e8c7d9e2bca04f796319d', 'b1fdb8d0e7c97e784fc551787ed1206f1bd80830', 'd15038a701966aac78344f1ddc9c43a2e2bbda6c']
+  actual:   ['b78e7fdde4d8b0f2913e8c7d9e2bca04f796319d', 'b1fdb8d0e7c97e784fc551787ed1206f1bd80830', 'd15038a701966aac78344f1ddc9c43a2e2bbda6c']
+HEAD tree
+  expected: '70d571a7a75867c09d38254b1252d5e2402adaa6'
+  actual:   '70d571a7a75867c09d38254b1252d5e2402adaa6'
+Index tree
+  expected: '70d571a7a75867c09d38254b1252d5e2402adaa6'
+  actual:   '70d571a7a75867c09d38254b1252d5e2402adaa6'
+Working notes.txt
+  expected: b'alpha\nbeta\n'
+  actual:   b'alpha\nbeta\n'
+Working todo.txt
+  expected: b'one\n'
+  actual:   b'one\n'
+Porcelain status
+  expected: ''
+  actual:   ''
+
+After setting the wrong name
+Local user.name
+  expected: 'Wrong Name'
+  actual:   'Wrong Name'
+Author identity for new commits
+  expected: 'Wrong Name <student@example.invalid>'
+  actual:   'Wrong Name <student@example.invalid>'
+Recorded authors
+  expected: ['Course Student <student@example.invalid>', 'Course Student <student@example.invalid>', 'Course Student <student@example.invalid>']
+  actual:   ['Course Student <student@example.invalid>', 'Course Student <student@example.invalid>', 'Course Student <student@example.invalid>']
+Symbolic HEAD
+  expected: 'refs/heads/main'
+  actual:   'refs/heads/main'
+Main and topic tips
+  expected: ['b78e7fdde4d8b0f2913e8c7d9e2bca04f796319d', 'b1fdb8d0e7c97e784fc551787ed1206f1bd80830']
+  actual:   ['b78e7fdde4d8b0f2913e8c7d9e2bca04f796319d', 'b1fdb8d0e7c97e784fc551787ed1206f1bd80830']
+Main ancestry
+  expected: ['b78e7fdde4d8b0f2913e8c7d9e2bca04f796319d', 'b1fdb8d0e7c97e784fc551787ed1206f1bd80830', 'd15038a701966aac78344f1ddc9c43a2e2bbda6c']
+  actual:   ['b78e7fdde4d8b0f2913e8c7d9e2bca04f796319d', 'b1fdb8d0e7c97e784fc551787ed1206f1bd80830', 'd15038a701966aac78344f1ddc9c43a2e2bbda6c']
+HEAD tree
+  expected: '70d571a7a75867c09d38254b1252d5e2402adaa6'
+  actual:   '70d571a7a75867c09d38254b1252d5e2402adaa6'
+Index tree
+  expected: '70d571a7a75867c09d38254b1252d5e2402adaa6'
+  actual:   '70d571a7a75867c09d38254b1252d5e2402adaa6'
+Working notes.txt
+  expected: b'alpha\nbeta\n'
+  actual:   b'alpha\nbeta\n'
+Working todo.txt
+  expected: b'one\n'
+  actual:   b'one\n'
+Porcelain status
+  expected: ''
+  actual:   ''
+
+After restoring the saved name
+Local user.name
+  expected: 'Course Student'
+  actual:   'Course Student'
+Author identity for new commits
+  expected: 'Course Student <student@example.invalid>'
+  actual:   'Course Student <student@example.invalid>'
+Recorded authors
+  expected: ['Course Student <student@example.invalid>', 'Course Student <student@example.invalid>', 'Course Student <student@example.invalid>']
+  actual:   ['Course Student <student@example.invalid>', 'Course Student <student@example.invalid>', 'Course Student <student@example.invalid>']
+Symbolic HEAD
+  expected: 'refs/heads/main'
+  actual:   'refs/heads/main'
+Main and topic tips
+  expected: ['b78e7fdde4d8b0f2913e8c7d9e2bca04f796319d', 'b1fdb8d0e7c97e784fc551787ed1206f1bd80830']
+  actual:   ['b78e7fdde4d8b0f2913e8c7d9e2bca04f796319d', 'b1fdb8d0e7c97e784fc551787ed1206f1bd80830']
+Main ancestry
+  expected: ['b78e7fdde4d8b0f2913e8c7d9e2bca04f796319d', 'b1fdb8d0e7c97e784fc551787ed1206f1bd80830', 'd15038a701966aac78344f1ddc9c43a2e2bbda6c']
+  actual:   ['b78e7fdde4d8b0f2913e8c7d9e2bca04f796319d', 'b1fdb8d0e7c97e784fc551787ed1206f1bd80830', 'd15038a701966aac78344f1ddc9c43a2e2bbda6c']
+HEAD tree
+  expected: '70d571a7a75867c09d38254b1252d5e2402adaa6'
+  actual:   '70d571a7a75867c09d38254b1252d5e2402adaa6'
+Index tree
+  expected: '70d571a7a75867c09d38254b1252d5e2402adaa6'
+  actual:   '70d571a7a75867c09d38254b1252d5e2402adaa6'
+Working notes.txt
+  expected: b'alpha\nbeta\n'
+  actual:   b'alpha\nbeta\n'
+Working todo.txt
+  expected: b'one\n'
+  actual:   b'one\n'
+Porcelain status
+  expected: ''
+  actual:   ''
+All assertions passed.
