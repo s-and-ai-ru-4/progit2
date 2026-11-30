@@ -1,0 +1,47 @@
+inputs: A=c3e1967f8dc7e103fe267a1043861e3c75f73a30 B=0818b06916bfd6bbb166f2a2c01f95c784b1a1fe C=f60d33832d6358c9dba4a72425aa63f93e30294e
+notes.txt blob: fbbee861521bd5355538b096fa3998541cd33909 -> 17f2fc0a7500e6b218190262d5a329086ba965ff
+whitespace: f60d33832d6358c9dba4a72425aa63f93e30294e -> 91198d7ce463ee35c3288a155b9ac020a4ff494a
+main stays at C
+  expected: 'f60d33832d6358c9dba4a72425aa63f93e30294e'
+  actual:   'f60d33832d6358c9dba4a72425aa63f93e30294e'
+topic stays at B
+  expected: '0818b06916bfd6bbb166f2a2c01f95c784b1a1fe'
+  actual:   '0818b06916bfd6bbb166f2a2c01f95c784b1a1fe'
+new commit's parent is C
+  expected: 'f60d33832d6358c9dba4a72425aa63f93e30294e'
+  actual:   'f60d33832d6358c9dba4a72425aa63f93e30294e'
+notes.txt blob changed
+  expected: True
+  actual:   True
+tree changed
+  expected: True
+  actual:   True
+todo.txt blob reused
+  expected: '5626abf0f72e58d7a153368ba57db4c673c0e171'
+  actual:   '5626abf0f72e58d7a153368ba57db4c673c0e171'
+diff --git a/notes.txt b/notes.txt
+index 17f2fc0..21643d9 100644
+--- a/notes.txt
++++ b/notes.txt
+@@ -1,2 +1,2 @@
+ alpha
+-beta
++gamma
+
+diff -b changed lines
+  expected: ['-beta', '+gamma']
+  actual:   ['-beta', '+gamma']
+diff -b changed no refs, index or file
+  expected: True
+  actual:   True
+index holds committed blob
+  expected: '17f2fc0a7500e6b218190262d5a329086ba965ff'
+  actual:   '17f2fc0a7500e6b218190262d5a329086ba965ff'
+worktree differs from index
+  expected: True
+  actual:   True
+status
+  expected: ' M notes.txt\n'
+  actual:   ' M notes.txt\n'
+tools: git version 2.43.0 | Python 3.13.18
+PASS
