@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "commit_A_created": true,
+    "commit_B_created": true,
+    "commit_C_created": true,
+    "topic_branch_starts_at_B": true,
+    "main_branch_remains_at_C": true,
+    "submodule_remote_default_is_main": true,
+    "submodule_checkout_matches_remote_main": true,
+    "submodule_added_on_topic": true,
+    "gitmodules_staged": true,
+    "submodule_gitlink_staged": true,
+    "gitlink_points_to_submodule_commit": true,
+    "gitmodules_contains_remote_url": true,
+    "working_tree_has_no_unstaged_changes": true
+  },
+  "evidence": {
+    "commit_A": "33517401af6c8f1509c1da9f3d1e82161a16af20",
+    "commit_B": "64157c1c122c147d39ce3a62194f3f4b4b73455c",
+    "commit_C": "5b5aec8505f9d93781bd384ab2b545a6d66b446b",
+    "main_head_after_add": "5b5aec8505f9d93781bd384ab2b545a6d66b446b",
+    "topic_head_after_add": "64157c1c122c147d39ce3a62194f3f4b4b73455c",
+    "current_branch": "topic",
+    "submodule_remote_HEAD": "refs/heads/main",
+    "submodule_commit": "6059d877868274b7a3b6cf56df39f660f461e546",
+    "submodule_checkout": "6059d877868274b7a3b6cf56df39f660f461e546",
+    "staged_files": [
+      ".gitmodules",
+      "DbConnector"
+    ],
+    "gitlink": "160000 6059d877868274b7a3b6cf56df39f660f461e546 0\tDbConnector",
+    "gitmodules": "[submodule \"DbConnector\"]\n\tpath = DbConnector\n\turl = file:///private/var/folders/y4/1ctqyg0x3gs71cp569nnyrg00000gn/T/R31-T044-uh_wixr3/DbConnector.git\n",
+    "submodule_url": "file:///private/var/folders/y4/1ctqyg0x3gs71cp569nnyrg00000gn/T/R31-T044-uh_wixr3/DbConnector.git"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "current_branch": "topic",
+  "main_branch": "C",
+  "topic_branch": "B",
+  "submodule_remote_default_branch": "main",
+  "submodule_checkout": "remote main commit",
+  "staged_files": [
+    ".gitmodules",
+    "DbConnector"
+  ],
+  "gitlink_mode": "160000",
+  "all_checks_expected_to_pass": true
+}

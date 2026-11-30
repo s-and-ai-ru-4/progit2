@@ -1,0 +1,29 @@
+{
+  "superproject": {
+    "default_branch": "main",
+    "topic_branch": "topic",
+    "author_name": "Course Student",
+    "author_email": "student@example.invalid"
+  },
+  "commits": {
+    "A": {
+      "message": "A: add alpha",
+      "notes.txt": "alpha\n"
+    },
+    "B": {
+      "message": "B: append beta",
+      "notes.txt": "alpha\nbeta\n"
+    },
+    "C": {
+      "message": "C: add todo",
+      "todo.txt": "one\n"
+    }
+  },
+  "submodule": {
+    "name": "DbConnector",
+    "path": "DbConnector",
+    "remote_default_branch": "main",
+    "url_scheme": "file://"
+  },
+  "operation": "git submodule add"
+}
