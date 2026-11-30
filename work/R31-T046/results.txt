@@ -1,0 +1,54 @@
+inputs (A, B, C): first=['3369ccb798c7e219f0f47b8f25dfef9254376436', 'c1bc197294fccbe10aad859c176383e72a7100bf', '0081f38641286536703f9f987f6a053134d2d53a'] second=['3369ccb798c7e219f0f47b8f25dfef9254376436', 'c1bc197294fccbe10aad859c176383e72a7100bf', '0081f38641286536703f9f987f6a053134d2d53a']
+equivalent fixtures: HEAD^{tree}
+  expected: '70d571a7a75867c09d38254b1252d5e2402adaa6'
+  actual:   '70d571a7a75867c09d38254b1252d5e2402adaa6'
+equivalent fixtures: topic^{tree}
+  expected: 'f85b72cccab2aab0cfca333f78ab1ff302be5f7b'
+  actual:   'f85b72cccab2aab0cfca333f78ab1ff302be5f7b'
+equivalent fixtures: status --short
+  expected: ' M notes.txt\n?? new.txt\n'
+  actual:   ' M notes.txt\n?? new.txt\n'
+equivalent fixtures: ls-files -s
+  expected: '100644 fbbee861521bd5355538b096fa3998541cd33909 0\tnotes.txt\n100644 5626abf0f72e58d7a153368ba57db4c673c0e171 0\ttodo.txt\n'
+  actual:   '100644 fbbee861521bd5355538b096fa3998541cd33909 0\tnotes.txt\n100644 5626abf0f72e58d7a153368ba57db4c673c0e171 0\ttodo.txt\n'
+equivalent fixtures: diff
+  expected: 'diff --git a/notes.txt b/notes.txt\nindex fbbee86..85c3040 100644\n--- a/notes.txt\n+++ b/notes.txt\n@@ -1,2 +1,3 @@\n alpha\n beta\n+gamma\n'
+  actual:   'diff --git a/notes.txt b/notes.txt\nindex fbbee86..85c3040 100644\n--- a/notes.txt\n+++ b/notes.txt\n@@ -1,2 +1,3 @@\n alpha\n beta\n+gamma\n'
+add -A: parent of new main is C
+  expected: '0081f38641286536703f9f987f6a053134d2d53a'
+  actual:   '0081f38641286536703f9f987f6a053134d2d53a'
+add -A: topic stays at B
+  expected: 'c1bc197294fccbe10aad859c176383e72a7100bf'
+  actual:   'c1bc197294fccbe10aad859c176383e72a7100bf'
+add -A: modified file committed
+  expected: 'alpha\nbeta\ngamma\n'
+  actual:   'alpha\nbeta\ngamma\n'
+commit -a: parent of new main is C
+  expected: '0081f38641286536703f9f987f6a053134d2d53a'
+  actual:   '0081f38641286536703f9f987f6a053134d2d53a'
+commit -a: topic stays at B
+  expected: 'c1bc197294fccbe10aad859c176383e72a7100bf'
+  actual:   'c1bc197294fccbe10aad859c176383e72a7100bf'
+commit -a: modified file committed
+  expected: 'alpha\nbeta\ngamma\n'
+  actual:   'alpha\nbeta\ngamma\n'
+add -A: tree
+  expected: ['new.txt', 'notes.txt', 'todo.txt']
+  actual:   ['new.txt', 'notes.txt', 'todo.txt']
+commit -a: tree
+  expected: ['notes.txt', 'todo.txt']
+  actual:   ['notes.txt', 'todo.txt']
+add -A: index
+  expected: ['new.txt', 'notes.txt', 'todo.txt']
+  actual:   ['new.txt', 'notes.txt', 'todo.txt']
+commit -a: index
+  expected: ['notes.txt', 'todo.txt']
+  actual:   ['notes.txt', 'todo.txt']
+add -A: status
+  expected: ''
+  actual:   ''
+commit -a: status
+  expected: '?? new.txt\n'
+  actual:   '?? new.txt\n'
+tools: git version 2.43.0 | Python 3.13.18
+PASS (command line only; Visual Studio Code was not tested)
