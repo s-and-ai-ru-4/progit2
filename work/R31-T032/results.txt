@@ -1,0 +1,138 @@
+To file:///var/folders/_z/dydwd2bn32q939dl89j9csch0000gn/T/refspec-1x60pap7/remote.git
+ * [new branch]      main -> main
+ * [new branch]      topic -> topic
+3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]
+git version 2.54.0 (Apple Git-157)
+
+Before remote add
+Local refs
+  expected: {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9'}
+  actual:   {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9'}
+Remote refs
+  expected: {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9'}
+  actual:   {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9'}
+Symbolic HEAD
+  expected: 'refs/heads/main'
+  actual:   'refs/heads/main'
+HEAD commit
+  expected: '1c5bdd004ed8ae4ef43d49254a8051cc73450254'
+  actual:   '1c5bdd004ed8ae4ef43d49254a8051cc73450254'
+Commit parents
+  expected: ['1c5bdd004ed8ae4ef43d49254a8051cc73450254 3725207a6f6842e97a00fca5944d6e533bc74cd9', '3725207a6f6842e97a00fca5944d6e533bc74cd9 6d1d301be0a5c3a90003c1f32434dfedf422519d', '6d1d301be0a5c3a90003c1f32434dfedf422519d']
+  actual:   ['1c5bdd004ed8ae4ef43d49254a8051cc73450254 3725207a6f6842e97a00fca5944d6e533bc74cd9', '3725207a6f6842e97a00fca5944d6e533bc74cd9 6d1d301be0a5c3a90003c1f32434dfedf422519d', '6d1d301be0a5c3a90003c1f32434dfedf422519d']
+Index entries
+  expected: ['100644 fbbee861521bd5355538b096fa3998541cd33909 0\tnotes.txt', '100644 5626abf0f72e58d7a153368ba57db4c673c0e171 0\ttodo.txt']
+  actual:   ['100644 fbbee861521bd5355538b096fa3998541cd33909 0\tnotes.txt', '100644 5626abf0f72e58d7a153368ba57db4c673c0e171 0\ttodo.txt']
+Working files
+  expected: {'notes.txt': b'alpha\nbeta\n', 'todo.txt': b'one\n'}
+  actual:   {'notes.txt': b'alpha\nbeta\n', 'todo.txt': b'one\n'}
+Porcelain status
+  expected: ''
+  actual:   ''
+Origin URL
+  expected: 'file:///var/folders/_z/dydwd2bn32q939dl89j9csch0000gn/T/refspec-1x60pap7/remote.git'
+  actual:   'file:///var/folders/_z/dydwd2bn32q939dl89j9csch0000gn/T/refspec-1x60pap7/remote.git'
+Fetch refspec
+  expected: '+refs/heads/*:refs/remotes/origin/*'
+  actual:   '+refs/heads/*:refs/remotes/origin/*'
+FETCH_HEAD exists after remote add
+  expected: False
+  actual:   False
+
+Before fetch
+Local refs
+  expected: {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9'}
+  actual:   {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9'}
+Remote refs
+  expected: {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9'}
+  actual:   {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9'}
+Symbolic HEAD
+  expected: 'refs/heads/main'
+  actual:   'refs/heads/main'
+HEAD commit
+  expected: '1c5bdd004ed8ae4ef43d49254a8051cc73450254'
+  actual:   '1c5bdd004ed8ae4ef43d49254a8051cc73450254'
+Commit parents
+  expected: ['1c5bdd004ed8ae4ef43d49254a8051cc73450254 3725207a6f6842e97a00fca5944d6e533bc74cd9', '3725207a6f6842e97a00fca5944d6e533bc74cd9 6d1d301be0a5c3a90003c1f32434dfedf422519d', '6d1d301be0a5c3a90003c1f32434dfedf422519d']
+  actual:   ['1c5bdd004ed8ae4ef43d49254a8051cc73450254 3725207a6f6842e97a00fca5944d6e533bc74cd9', '3725207a6f6842e97a00fca5944d6e533bc74cd9 6d1d301be0a5c3a90003c1f32434dfedf422519d', '6d1d301be0a5c3a90003c1f32434dfedf422519d']
+Index entries
+  expected: ['100644 fbbee861521bd5355538b096fa3998541cd33909 0\tnotes.txt', '100644 5626abf0f72e58d7a153368ba57db4c673c0e171 0\ttodo.txt']
+  actual:   ['100644 fbbee861521bd5355538b096fa3998541cd33909 0\tnotes.txt', '100644 5626abf0f72e58d7a153368ba57db4c673c0e171 0\ttodo.txt']
+Working files
+  expected: {'notes.txt': b'alpha\nbeta\n', 'todo.txt': b'one\n'}
+  actual:   {'notes.txt': b'alpha\nbeta\n', 'todo.txt': b'one\n'}
+Porcelain status
+  expected: ''
+  actual:   ''
+From file:///var/folders/_z/dydwd2bn32q939dl89j9csch0000gn/T/refspec-1x60pap7/remote
+ * [new branch]      main       -> origin/main
+ * [new branch]      topic      -> origin/topic
+Symbolic origin/HEAD
+  expected: 'refs/remotes/origin/main'
+  actual:   'refs/remotes/origin/main'
+origin/HEAD commit
+  expected: '1c5bdd004ed8ae4ef43d49254a8051cc73450254'
+  actual:   '1c5bdd004ed8ae4ef43d49254a8051cc73450254'
+
+After fetch
+Local refs
+  expected: {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9', 'refs/remotes/origin/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/remotes/origin/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9', 'refs/remotes/origin/HEAD': '1c5bdd004ed8ae4ef43d49254a8051cc73450254'}
+  actual:   {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9', 'refs/remotes/origin/HEAD': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/remotes/origin/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/remotes/origin/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9'}
+Remote refs
+  expected: {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9'}
+  actual:   {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9'}
+Symbolic HEAD
+  expected: 'refs/heads/main'
+  actual:   'refs/heads/main'
+HEAD commit
+  expected: '1c5bdd004ed8ae4ef43d49254a8051cc73450254'
+  actual:   '1c5bdd004ed8ae4ef43d49254a8051cc73450254'
+Commit parents
+  expected: ['1c5bdd004ed8ae4ef43d49254a8051cc73450254 3725207a6f6842e97a00fca5944d6e533bc74cd9', '3725207a6f6842e97a00fca5944d6e533bc74cd9 6d1d301be0a5c3a90003c1f32434dfedf422519d', '6d1d301be0a5c3a90003c1f32434dfedf422519d']
+  actual:   ['1c5bdd004ed8ae4ef43d49254a8051cc73450254 3725207a6f6842e97a00fca5944d6e533bc74cd9', '3725207a6f6842e97a00fca5944d6e533bc74cd9 6d1d301be0a5c3a90003c1f32434dfedf422519d', '6d1d301be0a5c3a90003c1f32434dfedf422519d']
+Index entries
+  expected: ['100644 fbbee861521bd5355538b096fa3998541cd33909 0\tnotes.txt', '100644 5626abf0f72e58d7a153368ba57db4c673c0e171 0\ttodo.txt']
+  actual:   ['100644 fbbee861521bd5355538b096fa3998541cd33909 0\tnotes.txt', '100644 5626abf0f72e58d7a153368ba57db4c673c0e171 0\ttodo.txt']
+Working files
+  expected: {'notes.txt': b'alpha\nbeta\n', 'todo.txt': b'one\n'}
+  actual:   {'notes.txt': b'alpha\nbeta\n', 'todo.txt': b'one\n'}
+Porcelain status
+  expected: ''
+  actual:   ''
+Remote-tracking tip IDs
+  expected: ['1c5bdd004ed8ae4ef43d49254a8051cc73450254', '3725207a6f6842e97a00fca5944d6e533bc74cd9']
+  actual:   ['1c5bdd004ed8ae4ef43d49254a8051cc73450254', '3725207a6f6842e97a00fca5944d6e533bc74cd9']
+FETCH_HEAD tip IDs
+  expected: ['1c5bdd004ed8ae4ef43d49254a8051cc73450254', '3725207a6f6842e97a00fca5944d6e533bc74cd9']
+  actual:   ['1c5bdd004ed8ae4ef43d49254a8051cc73450254', '3725207a6f6842e97a00fca5944d6e533bc74cd9']
+git log origin/main
+  expected: ['1c5bdd004ed8ae4ef43d49254a8051cc73450254', '3725207a6f6842e97a00fca5944d6e533bc74cd9', '6d1d301be0a5c3a90003c1f32434dfedf422519d']
+  actual:   ['1c5bdd004ed8ae4ef43d49254a8051cc73450254', '3725207a6f6842e97a00fca5944d6e533bc74cd9', '6d1d301be0a5c3a90003c1f32434dfedf422519d']
+
+After log
+Local refs
+  expected: {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9', 'refs/remotes/origin/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/remotes/origin/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9', 'refs/remotes/origin/HEAD': '1c5bdd004ed8ae4ef43d49254a8051cc73450254'}
+  actual:   {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9', 'refs/remotes/origin/HEAD': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/remotes/origin/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/remotes/origin/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9'}
+Remote refs
+  expected: {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9'}
+  actual:   {'refs/heads/main': '1c5bdd004ed8ae4ef43d49254a8051cc73450254', 'refs/heads/topic': '3725207a6f6842e97a00fca5944d6e533bc74cd9'}
+Symbolic HEAD
+  expected: 'refs/heads/main'
+  actual:   'refs/heads/main'
+HEAD commit
+  expected: '1c5bdd004ed8ae4ef43d49254a8051cc73450254'
+  actual:   '1c5bdd004ed8ae4ef43d49254a8051cc73450254'
+Commit parents
+  expected: ['1c5bdd004ed8ae4ef43d49254a8051cc73450254 3725207a6f6842e97a00fca5944d6e533bc74cd9', '3725207a6f6842e97a00fca5944d6e533bc74cd9 6d1d301be0a5c3a90003c1f32434dfedf422519d', '6d1d301be0a5c3a90003c1f32434dfedf422519d']
+  actual:   ['1c5bdd004ed8ae4ef43d49254a8051cc73450254 3725207a6f6842e97a00fca5944d6e533bc74cd9', '3725207a6f6842e97a00fca5944d6e533bc74cd9 6d1d301be0a5c3a90003c1f32434dfedf422519d', '6d1d301be0a5c3a90003c1f32434dfedf422519d']
+Index entries
+  expected: ['100644 fbbee861521bd5355538b096fa3998541cd33909 0\tnotes.txt', '100644 5626abf0f72e58d7a153368ba57db4c673c0e171 0\ttodo.txt']
+  actual:   ['100644 fbbee861521bd5355538b096fa3998541cd33909 0\tnotes.txt', '100644 5626abf0f72e58d7a153368ba57db4c673c0e171 0\ttodo.txt']
+Working files
+  expected: {'notes.txt': b'alpha\nbeta\n', 'todo.txt': b'one\n'}
+  actual:   {'notes.txt': b'alpha\nbeta\n', 'todo.txt': b'one\n'}
+Porcelain status
+  expected: ''
+  actual:   ''
+
+All assertions passed.
