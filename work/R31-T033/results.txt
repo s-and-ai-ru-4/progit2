@@ -1,0 +1,77 @@
+Python 3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]
+git version 2.54.0 (Apple Git-157)
+Cloning into '/var/folders/_z/dydwd2bn32q939dl89j9csch0000gn/T/p4-recovery-vnwmw8x5/clone'...
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/main
+  remotes/origin/topic
+Cloned branch tips
+  expected: ['9942ab27ab67552f19a03782f6a41992154114fe', '3a2a59b257c8223aede53f0e3b82eccd60cd46a4']
+  actual:   ['9942ab27ab67552f19a03782f6a41992154114fe', '3a2a59b257c8223aede53f0e3b82eccd60cd46a4']
+Original branch
+  expected: 'refs/heads/main'
+  actual:   'refs/heads/main'
+Original ancestry
+  expected: ['9942ab27ab67552f19a03782f6a41992154114fe', '3a2a59b257c8223aede53f0e3b82eccd60cd46a4', 'b92d7bee58146b5f058beca3c393e430d00dbad2']
+  actual:   ['9942ab27ab67552f19a03782f6a41992154114fe', '3a2a59b257c8223aede53f0e3b82eccd60cd46a4', 'b92d7bee58146b5f058beca3c393e430d00dbad2']
+Original status
+  expected: ''
+  actual:   ''
+Original todo.txt
+  expected: b'one\n'
+  actual:   b'one\n'
+Note: switching to 'origin/topic'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 3a2a59b B
+Detached status
+  expected: '## HEAD (no branch)'
+  actual:   '## HEAD (no branch)'
+Detached commit
+  expected: '3a2a59b257c8223aede53f0e3b82eccd60cd46a4'
+  actual:   '3a2a59b257c8223aede53f0e3b82eccd60cd46a4'
+Local main tip
+  expected: '9942ab27ab67552f19a03782f6a41992154114fe'
+  actual:   '9942ab27ab67552f19a03782f6a41992154114fe'
+todo.txt exists on topic
+  expected: False
+  actual:   False
+Previous HEAD position was 3a2a59b B
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+Recovered branch
+  expected: 'refs/heads/main'
+  actual:   'refs/heads/main'
+Recovered commit
+  expected: '9942ab27ab67552f19a03782f6a41992154114fe'
+  actual:   '9942ab27ab67552f19a03782f6a41992154114fe'
+Recovered tree
+  expected: '70d571a7a75867c09d38254b1252d5e2402adaa6'
+  actual:   '70d571a7a75867c09d38254b1252d5e2402adaa6'
+Recovered index tree
+  expected: '70d571a7a75867c09d38254b1252d5e2402adaa6'
+  actual:   '70d571a7a75867c09d38254b1252d5e2402adaa6'
+Recovered notes.txt
+  expected: b'alpha\nbeta\n'
+  actual:   b'alpha\nbeta\n'
+Recovered todo.txt
+  expected: b'one\n'
+  actual:   b'one\n'
+Recovered status
+  expected: ''
+  actual:   ''
+All assertions passed.
