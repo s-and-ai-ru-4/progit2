@@ -1,0 +1,61 @@
+Python 3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]
+git version 2.54.0 (Apple Git-157)
+
+Before reset
+Symbolic HEAD
+  expected: 'refs/heads/main'
+  actual:   'refs/heads/main'
+HEAD, main and topic
+  expected: ['0187d47aec22f4f5be64820cb8b2027bd40d57a9', '0187d47aec22f4f5be64820cb8b2027bd40d57a9', 'e89acb8fc97b03a6b1aa570749cd8038fa6bbfbf']
+  actual:   ['0187d47aec22f4f5be64820cb8b2027bd40d57a9', '0187d47aec22f4f5be64820cb8b2027bd40d57a9', 'e89acb8fc97b03a6b1aa570749cd8038fa6bbfbf']
+HEAD ancestry
+  expected: ['0187d47aec22f4f5be64820cb8b2027bd40d57a9', 'e89acb8fc97b03a6b1aa570749cd8038fa6bbfbf', '2c8a71cded4c11946b022573f030c3811950d7ba']
+  actual:   ['0187d47aec22f4f5be64820cb8b2027bd40d57a9', 'e89acb8fc97b03a6b1aa570749cd8038fa6bbfbf', '2c8a71cded4c11946b022573f030c3811950d7ba']
+HEAD commit tree
+  expected: 'tree 70d571a7a75867c09d38254b1252d5e2402adaa6'
+  actual:   'tree 70d571a7a75867c09d38254b1252d5e2402adaa6'
+HEAD tree entries
+  expected: ['100644 blob fbbee861521bd5355538b096fa3998541cd33909\tnotes.txt', '100644 blob 5626abf0f72e58d7a153368ba57db4c673c0e171\ttodo.txt']
+  actual:   ['100644 blob fbbee861521bd5355538b096fa3998541cd33909\tnotes.txt', '100644 blob 5626abf0f72e58d7a153368ba57db4c673c0e171\ttodo.txt']
+Index entries
+  expected: ['100644 fbbee861521bd5355538b096fa3998541cd33909 0\tnotes.txt', '100644 5626abf0f72e58d7a153368ba57db4c673c0e171 0\ttodo.txt']
+  actual:   ['100644 fbbee861521bd5355538b096fa3998541cd33909 0\tnotes.txt', '100644 5626abf0f72e58d7a153368ba57db4c673c0e171 0\ttodo.txt']
+Working notes.txt
+  expected: b'alpha\nbeta\n'
+  actual:   b'alpha\nbeta\n'
+Working todo.txt
+  expected: b'one\n'
+  actual:   b'one\n'
+Short status
+  expected: ''
+  actual:   ''
+
+After git reset --mixed topic
+Symbolic HEAD
+  expected: 'refs/heads/main'
+  actual:   'refs/heads/main'
+HEAD, main and topic
+  expected: ['e89acb8fc97b03a6b1aa570749cd8038fa6bbfbf', 'e89acb8fc97b03a6b1aa570749cd8038fa6bbfbf', 'e89acb8fc97b03a6b1aa570749cd8038fa6bbfbf']
+  actual:   ['e89acb8fc97b03a6b1aa570749cd8038fa6bbfbf', 'e89acb8fc97b03a6b1aa570749cd8038fa6bbfbf', 'e89acb8fc97b03a6b1aa570749cd8038fa6bbfbf']
+HEAD ancestry
+  expected: ['e89acb8fc97b03a6b1aa570749cd8038fa6bbfbf', '2c8a71cded4c11946b022573f030c3811950d7ba']
+  actual:   ['e89acb8fc97b03a6b1aa570749cd8038fa6bbfbf', '2c8a71cded4c11946b022573f030c3811950d7ba']
+HEAD commit tree
+  expected: 'tree f85b72cccab2aab0cfca333f78ab1ff302be5f7b'
+  actual:   'tree f85b72cccab2aab0cfca333f78ab1ff302be5f7b'
+HEAD tree entries
+  expected: ['100644 blob fbbee861521bd5355538b096fa3998541cd33909\tnotes.txt']
+  actual:   ['100644 blob fbbee861521bd5355538b096fa3998541cd33909\tnotes.txt']
+Index entries
+  expected: ['100644 fbbee861521bd5355538b096fa3998541cd33909 0\tnotes.txt']
+  actual:   ['100644 fbbee861521bd5355538b096fa3998541cd33909 0\tnotes.txt']
+Working notes.txt
+  expected: b'alpha\nbeta\n'
+  actual:   b'alpha\nbeta\n'
+Working todo.txt
+  expected: b'one\n'
+  actual:   b'one\n'
+Short status
+  expected: '?? todo.txt'
+  actual:   '?? todo.txt'
+All assertions passed.
