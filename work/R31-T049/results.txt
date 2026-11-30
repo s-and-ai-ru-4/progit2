@@ -1,0 +1,35 @@
+P1-P7 each have a step in the setup example
+fixture: A=e31082945d7602d91e17be8512dbfe9c3ad21746 B=71ac2ee9114ae476031cb8a6fa30e49582b1c230 C=ed2e244bb6518dcc6a38296ad948ee89386552a1
+P5 local user.name
+  expected: 'Course Student'
+  actual:   'Course Student'
+P5 local user.email
+  expected: 'student@example.invalid'
+  actual:   'student@example.invalid'
+current fixture branch
+  expected: 'main'
+  actual:   'main'
+topic points at B
+  expected: '71ac2ee9114ae476031cb8a6fa30e49582b1c230'
+  actual:   '71ac2ee9114ae476031cb8a6fa30e49582b1c230'
+main points at C
+  expected: 'ed2e244bb6518dcc6a38296ad948ee89386552a1'
+  actual:   'ed2e244bb6518dcc6a38296ad948ee89386552a1'
+history is C, B, A
+  expected: ['ed2e244bb6518dcc6a38296ad948ee89386552a1', '71ac2ee9114ae476031cb8a6fa30e49582b1c230', 'e31082945d7602d91e17be8512dbfe9c3ad21746']
+  actual:   ['ed2e244bb6518dcc6a38296ad948ee89386552a1', '71ac2ee9114ae476031cb8a6fa30e49582b1c230', 'e31082945d7602d91e17be8512dbfe9c3ad21746']
+P7 nothing staged
+  expected: ''
+  actual:   ''
+P7 no unstaged changes
+  expected: ''
+  actual:   ''
+P7 test detects a staged change
+  expected: 'todo.txt'
+  actual:   'todo.txt'
+SKIPPED: full hg clone example (P1-P4, P6 on a real clone). Missing: hg, git-remote-hg, python mercurial library
+global Git config unchanged
+  expected: True
+  actual:   True
+tools: git version 2.43.0 | Python 3.13.18
+PASS: Git-side checks (hg example not tested)
