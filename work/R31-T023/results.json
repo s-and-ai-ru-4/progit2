@@ -1,0 +1,21 @@
+{
+  "git_version": "git version 2.54.0 (Apple Git-157)",
+  "python_version": "3.9.6",
+  "input": "A/B/C history; topic at B; checkout topic; compare git grep beta, git grep one main, git grep one topic",
+  "expected": {
+    "working_tree_finds_beta": true,
+    "main_tree_finds_one": true,
+    "topic_tree_has_no_one": true,
+    "main_ref_unchanged": true,
+    "topic_ref_unchanged": true,
+    "current_branch_topic": true
+  },
+  "actual": {
+    "working_tree_finds_beta": true,
+    "main_tree_finds_one": true,
+    "topic_tree_has_no_one": true,
+    "main_ref_unchanged": true,
+    "topic_ref_unchanged": true,
+    "current_branch_topic": true
+  }
+}
