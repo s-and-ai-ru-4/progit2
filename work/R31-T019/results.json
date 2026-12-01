@@ -1,0 +1,19 @@
+{
+  "git_version": "git version 2.54.0 (Apple Git-157)",
+  "python_version": "3.9.6",
+  "input": "temporary main repo; configure name/email with --local; verify branch, identity, ref and clean status",
+  "expected": {
+    "branch_is_main": true,
+    "local_name": true,
+    "local_email": true,
+    "topic_at_B": true,
+    "status_clean": true
+  },
+  "actual": {
+    "branch_is_main": true,
+    "local_name": true,
+    "local_email": true,
+    "topic_at_B": true,
+    "status_clean": true
+  }
+}
