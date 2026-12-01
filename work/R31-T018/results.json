@@ -1,0 +1,21 @@
+{
+  "git_version": "git version 2.54.0 (Apple Git-157)",
+  "python_version": "3.9.6",
+  "input": "A(notes=alpha), B(notes+=beta), C(todo=one); topic at B; stage forgotten_file; git commit --amend",
+  "expected": {
+    "commit_changed": true,
+    "parent_is_B": true,
+    "topic_stays_at_B": true,
+    "tree_has_both_files": true,
+    "history_has_three_commits": true,
+    "working_tree_clean": true
+  },
+  "actual": {
+    "commit_changed": true,
+    "parent_is_B": true,
+    "topic_stays_at_B": true,
+    "tree_has_both_files": true,
+    "history_has_three_commits": true,
+    "working_tree_clean": true
+  }
+}
