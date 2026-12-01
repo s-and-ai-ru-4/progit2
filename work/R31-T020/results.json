@@ -1,0 +1,19 @@
+{
+  "git_version": "git version 2.54.0 (Apple Git-157)",
+  "python_version": "3.9.6",
+  "input": "A/B/C history; topic at B; predict then run git branch team-review main",
+  "expected": {
+    "new_ref_at_main": true,
+    "main_unchanged": true,
+    "head_stays_checked_out": true,
+    "no_commit_created": true,
+    "index_and_worktree_unchanged": true
+  },
+  "actual": {
+    "new_ref_at_main": true,
+    "main_unchanged": true,
+    "head_stays_checked_out": true,
+    "no_commit_created": true,
+    "index_and_worktree_unchanged": true
+  }
+}
