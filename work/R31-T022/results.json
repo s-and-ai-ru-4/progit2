@@ -1,0 +1,23 @@
+{
+  "git_version": "git version 2.54.0 (Apple Git-157)",
+  "python_version": "3.9.6",
+  "input": "A/B/C history; topic at B; stage todo.txt and create D on main",
+  "expected": {
+    "main_moves": true,
+    "topic_stays_at_B": true,
+    "head_attached_to_main": true,
+    "new_commit_parent_is_C": true,
+    "commit_contains_file": true,
+    "index_empty": true,
+    "working_tree_clean": true
+  },
+  "actual": {
+    "main_moves": true,
+    "topic_stays_at_B": true,
+    "head_attached_to_main": true,
+    "new_commit_parent_is_C": true,
+    "commit_contains_file": true,
+    "index_empty": true,
+    "working_tree_clean": true
+  }
+}
