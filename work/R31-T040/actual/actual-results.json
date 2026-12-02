@@ -1,0 +1,29 @@
+{
+  "commits": {
+    "A": "1b28ce0a0bda9af8f6eb8f957894d01be717c4cd",
+    "B": "a2e56c113ffaffbc22578a596ec8680358d22681",
+    "C": "e617d0a612a9d3f12ae33e7f523a2c7bd32ee288"
+  },
+  "branches": {
+    "main": "e617d0a612a9d3f12ae33e7f523a2c7bd32ee288",
+    "topic": "a2e56c113ffaffbc22578a596ec8680358d22681"
+  },
+  "word_diff_A_to_B": "diff --git a/notes.txt b/notes.txt\nindex 4a58007..fbbee86 100644\n--- a/notes.txt\n+++ b/notes.txt\n@@ -1 +1,2 @@\nalpha\n{+beta+}",
+  "branch_diff_topic_to_main": "diff --git a/todo.txt b/todo.txt\nnew file mode 100644\nindex 0000000..5626abf\n--- /dev/null\n+++ b/todo.txt\n@@ -0,0 +1 @@\n{+one+}",
+  "checks": {
+    "main_points_to_commit_C": true,
+    "topic_points_to_commit_B": true,
+    "commit_A_is_ancestor_of_B": true,
+    "commit_B_is_ancestor_of_C": true,
+    "commit_A_created_notes": true,
+    "commit_B_appended_beta": true,
+    "commit_C_created_todo": true,
+    "word_diff_shows_beta": true,
+    "branch_diff_shows_todo": true,
+    "branch_diff_does_not_change_notes": true,
+    "working_tree_clean": true
+  },
+  "total_checks": 11,
+  "passed": 11,
+  "failed": 0
+}

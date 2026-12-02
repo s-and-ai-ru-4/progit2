@@ -1,0 +1,19 @@
+{
+  "expected_branches": {
+    "main": "commit_C",
+    "topic": "commit_B"
+  },
+  "expected_history": [
+    "A: create notes.txt containing alpha",
+    "B: append beta to notes.txt",
+    "C: create todo.txt containing one"
+  ],
+  "expected_word_diff_A_to_B": "{+beta+}",
+  "expected_branch_diff_topic_to_main": {
+    "file": "todo.txt",
+    "change": "{+one+}",
+    "notes_txt_should_appear": false
+  },
+  "expected_working_tree": "clean",
+  "expected_total_checks": 11
+}

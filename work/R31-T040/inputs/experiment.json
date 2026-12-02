@@ -1,0 +1,21 @@
+{
+  "branch": "main",
+  "topic_branch": "topic",
+  "author_name": "Course Student",
+  "author_email": "student@example.invalid",
+  "commits": {
+    "A": {
+      "file": "notes.txt",
+      "content": "alpha\n"
+    },
+    "B": {
+      "file": "notes.txt",
+      "append": "beta\n"
+    },
+    "C": {
+      "file": "todo.txt",
+      "content": "one\n"
+    }
+  },
+  "operation": "git diff --word-diff"
+}
